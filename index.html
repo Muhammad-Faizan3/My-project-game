@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Retro NES Snake</title>
+</head>
+<body>
+    <div class="nes-container">
+        <h1>RETRO SNAKE</h1>
+        <div class="score-display">SCORE: <span id="score">0</span></div>
+        
+        <div class="game-area">
+            <canvas id="game-canvas" width="400" height="400"></canvas>
+            <div class="scanlines"></div>
+            <div class="crt-effect"></div>
+            <div class="nes-border"></div>
+            
+            <div class="game-over" id="game-over">
+                <h2>GAME OVER</h2>
+                <div class="score-display">FINAL SCORE: <span id="final-score">0</span></div>
+                <button class="btn" id="restart-btn">PLAY AGAIN</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button class="btn" id="start-btn">START GAME</button>
+            
+            <div class="direction-pad">
+                <button class="direction-btn up-btn" id="up-btn">↑</button>
+                <button class="direction-btn left-btn" id="left-btn">←</button>
+                <button class="direction-btn right-btn" id="right-btn">→</button>
+                <button class="direction-btn down-btn" id="down-btn">↓</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
